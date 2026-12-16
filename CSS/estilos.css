@@ -1,0 +1,187 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&family=Overpass:wght@100..900&family=Source+Sans+3:wght@200..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(192, 195, 197);
+    background-size: cover;
+    overflow-x: hidden;
+    min-height: 100vh;
+}
+
+main {
+    margin: 0 5rem 0 5rem;
+}
+
+header {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    background-color: #53403b;
+    background-image: url('../imagens/madeira_fundo.jpg');
+    background-repeat: repeat;
+    gap: clamp(1rem, 5vw, 3rem);
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.1);
+}
+
+nav {
+    max-width: 100%;
+    margin-left: 0.5rem;
+    margin-right: 0.25rem;
+    background-color: #332E2C;
+    padding: 0.5rem 0.75rem;
+    margin-top: auto;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.2rem;
+}
+
+nav a:hover {
+    color: #886e0d;
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex;
+    flex-flow: row wrap;
+    list-style: none;
+    gap: 1.25rem;
+}
+
+main {
+    flex: 1;
+    min-width: 0;
+    padding: 0.625rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.625rem;
+    margin-left: 3.125rem;
+    margin-top: 5rem;
+}
+
+.row {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+    gap: 1.25rem;
+}
+
+figure {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.4375rem;
+    background-color: #674b41;
+    border-radius: 0.625rem;
+    width: 25.625rem;
+    margin: 0.625rem;
+}
+
+figure:hover{
+    background-color: #bfaea8;
+}
+
+#inicio img {
+    width: 10rem;
+    height: 10rem;
+    border-radius: 50%;
+    margin-left: 1.5rem;
+}
+
+h1 {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 2.5rem;
+    color: white;
+}
+
+h2 {
+    font-family: 'Overpass', sans-serif;
+    font-size: 1.5rem;
+    color: white;
+    font-weight: 300;
+    font-style: italic;
+}
+
+.caixa {
+    background-color: #674b41;
+    border: 1px solid #674b41;
+    border-radius: 0.625rem;
+    padding: 0.625rem;
+    margin: 0.625rem;
+    max-width: fit-content;
+}
+
+header h2 {
+    font-family: 'Overpass', sans-serif;
+    font-size: 1.5rem;
+    color: white;
+    font-weight: 300;
+    font-style: italic;
+
+}
+
+p {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1rem;
+    color: black;
+    text-align: justify;
+    padding: 0.625rem;
+}
+
+.flexbox1 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 7rem;
+    margin-top: -5rem;
+}
+
+.flexbox2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3rem;
+    justify-content: center;
+}
+
+#passado h2 {
+    margin: 0.625rem auto;
+    text-align: center;
+}
+
+footer {
+    background-color: #53403b;
+    background-image: url('../imagens/madeira_fundo.jpg');
+    background-repeat: repeat;
+    padding: 0.625rem;
+    text-align: center;
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1rem;
+}
+
+footer p {
+    color: white;
+}
+
+h3 {
+    font-family: 'Overpass', sans-serif;
+    font-size: 1.25rem;
+    color: white;
+    font-weight: 300;
+}
+
+figcaption {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1rem;
+    color: white;
+}
+
